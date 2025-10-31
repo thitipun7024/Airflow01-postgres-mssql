@@ -1,0 +1,22 @@
+[2025-10-31T10:37:33.502+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-10-31T10:37:33.509+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: update_status_shipment_thpost.fetch_pending_tracking_nos manual__2025-10-31T10:37:31.827027+00:00 [queued]>
+[2025-10-31T10:37:33.512+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: update_status_shipment_thpost.fetch_pending_tracking_nos manual__2025-10-31T10:37:31.827027+00:00 [queued]>
+[2025-10-31T10:37:33.513+0000] {taskinstance.py:2866} INFO - Starting attempt 1 of 3
+[2025-10-31T10:37:33.517+0000] {taskinstance.py:2889} INFO - Executing <Task(_PythonDecoratedOperator): fetch_pending_tracking_nos> on 2025-10-31 10:37:31.827027+00:00
+[2025-10-31T10:37:33.520+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=300) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-10-31T10:37:33.521+0000] {standard_task_runner.py:72} INFO - Started process 301 to run task
+[2025-10-31T10:37:33.521+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'update_status_shipment_thpost', 'fetch_pending_tracking_nos', 'manual__2025-10-31T10:37:31.827027+00:00', '--job-id', '33', '--raw', '--subdir', 'DAGS_FOLDER/update_status_shipment_dag.py', '--cfg-path', '/tmp/tmppnp6svtr']
+[2025-10-31T10:37:33.522+0000] {standard_task_runner.py:105} INFO - Job 33: Subtask fetch_pending_tracking_nos
+[2025-10-31T10:37:33.541+0000] {task_command.py:467} INFO - Running <TaskInstance: update_status_shipment_thpost.fetch_pending_tracking_nos manual__2025-10-31T10:37:31.827027+00:00 [running]> on host 830eddc73621
+[2025-10-31T10:37:33.572+0000] {taskinstance.py:3132} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data-team' AIRFLOW_CTX_DAG_ID='update_status_shipment_thpost' AIRFLOW_CTX_TASK_ID='fetch_pending_tracking_nos' AIRFLOW_CTX_EXECUTION_DATE='2025-10-31T10:37:31.827027+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-10-31T10:37:31.827027+00:00'
+[2025-10-31T10:37:33.572+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2025-10-31T10:37:33.574+0000] {crypto.py:82} WARNING - empty cryptography key - values will not be stored encrypted.
+[2025-10-31T10:37:33.575+0000] {base.py:84} INFO - Retrieving connection 'mssql_shipment'
+[2025-10-31T10:37:33.661+0000] {python.py:240} INFO - Done. Returned value was: ['DT120123456', 'DT123424234234', 'EMS000000002', 'EMS000000003', 'EMS000000004', 'EMS000000010', 'EMS000000011', 'EMS012345678', 'EMS112233400444', 'EMS123456789', 'ET01223455667', 'KK123141241']
+[2025-10-31T10:37:33.673+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2025-10-31T10:37:33.674+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=update_status_shipment_thpost, task_id=fetch_pending_tracking_nos, run_id=manual__2025-10-31T10:37:31.827027+00:00, execution_date=20251031T103731, start_date=20251031T103733, end_date=20251031T103733
+[2025-10-31T10:37:33.704+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-10-31T10:37:33.718+0000] {taskinstance.py:3895} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-10-31T10:37:33.719+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

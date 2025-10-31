@@ -1,0 +1,20 @@
+[2025-10-31T10:12:11.004+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2025-10-31T10:12:11.010+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: update_status_shipment_thpost.get_access_token manual__2025-10-31T09:52:05.944673+00:00 [queued]>
+[2025-10-31T10:12:11.012+0000] {taskinstance.py:2613} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: update_status_shipment_thpost.get_access_token manual__2025-10-31T09:52:05.944673+00:00 [queued]>
+[2025-10-31T10:12:11.012+0000] {taskinstance.py:2866} INFO - Starting attempt 3 of 3
+[2025-10-31T10:12:11.016+0000] {taskinstance.py:2889} INFO - Executing <Task(_PythonDecoratedOperator): get_access_token> on 2025-10-31 09:52:05.944673+00:00
+[2025-10-31T10:12:11.019+0000] {warnings.py:112} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:70: DeprecationWarning: This process (pid=98) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid = os.fork()
+
+[2025-10-31T10:12:11.019+0000] {standard_task_runner.py:72} INFO - Started process 99 to run task
+[2025-10-31T10:12:11.020+0000] {standard_task_runner.py:104} INFO - Running: ['***', 'tasks', 'run', 'update_status_shipment_thpost', 'get_access_token', 'manual__2025-10-31T09:52:05.944673+00:00', '--job-id', '23', '--raw', '--subdir', 'DAGS_FOLDER/update_status_shipment_dag.py', '--cfg-path', '/tmp/tmpeezoj8ap']
+[2025-10-31T10:12:11.020+0000] {standard_task_runner.py:105} INFO - Job 23: Subtask get_access_token
+[2025-10-31T10:12:11.036+0000] {task_command.py:467} INFO - Running <TaskInstance: update_status_shipment_thpost.get_access_token manual__2025-10-31T09:52:05.944673+00:00 [running]> on host 830eddc73621
+[2025-10-31T10:12:11.062+0000] {taskinstance.py:3132} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='data-team' AIRFLOW_CTX_DAG_ID='update_status_shipment_thpost' AIRFLOW_CTX_TASK_ID='get_access_token' AIRFLOW_CTX_EXECUTION_DATE='2025-10-31T09:52:05.944673+00:00' AIRFLOW_CTX_TRY_NUMBER='3' AIRFLOW_CTX_DAG_RUN_ID='manual__2025-10-31T09:52:05.944673+00:00'
+[2025-10-31T10:12:11.062+0000] {taskinstance.py:731} INFO - ::endgroup::
+[2025-10-31T10:12:11.264+0000] {python.py:240} INFO - Done. Returned value was: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzUxMiJ9.eyJpc3MiOiJzZWN1cmUtYXBpIiwiYXVkIjoic2VjdXJlLWFwcCIsInN1YiI6IkF1dGhvcml6YXRpb24iLCJleHAiOjE3NjQ0OTc1MzEsInJvbCI6WyJST0xFX1VTRVIiXSwiZCpzaWciOnsicCI6InpXNzB4IiwicyI6bnVsbCwidSI6ImM5NGRmNjNhNTYzNTQ0ZDExMTVhZjQzM2YzMTdiODgxIiwiZiI6InhzeiM5In19.DHt_Yl46t27bA-9CK4Ga93EM1IPjjTDz1ekU6UrdyQC3yHKvv3YYo4LwpfQqNP_Lz9D8KVy6SpOOmTzkzdR1AQ
+[2025-10-31T10:12:11.276+0000] {taskinstance.py:340} INFO - ::group::Post task execution logs
+[2025-10-31T10:12:11.276+0000] {taskinstance.py:352} INFO - Marking task as SUCCESS. dag_id=update_status_shipment_thpost, task_id=get_access_token, run_id=manual__2025-10-31T09:52:05.944673+00:00, execution_date=20251031T095205, start_date=20251031T101211, end_date=20251031T101211
+[2025-10-31T10:12:11.289+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2025-10-31T10:12:11.298+0000] {taskinstance.py:3895} INFO - 1 downstream tasks scheduled from follow-on schedule check
+[2025-10-31T10:12:11.299+0000] {local_task_job_runner.py:245} INFO - ::endgroup::
