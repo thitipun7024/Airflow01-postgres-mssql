@@ -45680,3 +45680,12 @@ File Path                                        PID    Runtime      # DAGs    #
 /opt/airflow/dags/update_status_shipment_dag.py                           1           0  0.07s           2025-10-31T15:51:54                      12
 /opt/airflow/dags/example_hello.py                                        1           0  0.06s           2025-10-31T15:51:54                      12
 ================================================================================
+[2025-10-31T15:52:25.973+0000] {manager.py:997} INFO - 
+================================================================================
+DAG File Processing Stats
+
+File Path                                        PID    Runtime      # DAGs    # Errors  Last Runtime    Last Run               Last # of DB Queries
+-----------------------------------------------  -----  ---------  --------  ----------  --------------  -------------------  ----------------------
+/opt/airflow/dags/update_status_shipment_dag.py                           1           0  0.08s           2025-10-31T15:52:24                      12
+/opt/airflow/dags/example_hello.py                                        1           0  0.07s           2025-10-31T15:52:24                      12
+================================================================================

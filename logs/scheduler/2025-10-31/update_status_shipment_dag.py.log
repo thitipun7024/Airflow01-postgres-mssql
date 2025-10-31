@@ -2060,3 +2060,10 @@ AttributeError: '_TaskDecorator' object has no attribute 'update_relative'
 [2025-10-31T15:51:54.602+0000] {logging_mixin.py:190} INFO - [2025-10-31T15:51:54.602+0000] {dag.py:3239} INFO - Sync 1 DAGs
 [2025-10-31T15:51:54.614+0000] {logging_mixin.py:190} INFO - [2025-10-31T15:51:54.614+0000] {dag.py:4180} INFO - Setting next_dagrun for update_status_shipment_thpost to 2025-10-30 23:00:00+00:00, run_after=2025-10-31 23:00:00+00:00
 [2025-10-31T15:51:54.625+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/update_status_shipment_dag.py took 0.059 seconds
+[2025-10-31T15:52:24.905+0000] {processor.py:186} INFO - Started process (PID=1089) to work on /opt/airflow/dags/update_status_shipment_dag.py
+[2025-10-31T15:52:24.905+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/update_status_shipment_dag.py for tasks to queue
+[2025-10-31T15:52:24.908+0000] {logging_mixin.py:190} INFO - [2025-10-31T15:52:24.907+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/update_status_shipment_dag.py
+[2025-10-31T15:52:24.923+0000] {processor.py:925} INFO - DAG(s) 'update_status_shipment_thpost' retrieved from /opt/airflow/dags/update_status_shipment_dag.py
+[2025-10-31T15:52:24.941+0000] {logging_mixin.py:190} INFO - [2025-10-31T15:52:24.940+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2025-10-31T15:52:24.954+0000] {logging_mixin.py:190} INFO - [2025-10-31T15:52:24.954+0000] {dag.py:4180} INFO - Setting next_dagrun for update_status_shipment_thpost to 2025-10-30 23:00:00+00:00, run_after=2025-10-31 23:00:00+00:00
+[2025-10-31T15:52:24.965+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/update_status_shipment_dag.py took 0.065 seconds
